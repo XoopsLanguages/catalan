@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [catalan] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Mostra la contrasenya');
+define('_HIDE_PASSWORD', 'Amaga la contrasenya');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'El compte no s\'ha desat: no s\'ha pogut llegir el seu nivell actual. Torneu-ho a provar.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'El compte no s\'ha activat: no s\'han pogut oblidar els seus dispositius recordats. Torneu-ho a provar.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'El compte no s\'ha desat: algú altre n\'ha canviat el nivell mentrestant. Torneu a carregar el compte i torneu-ho a provar.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'No s\'ha pogut desar el compte.');

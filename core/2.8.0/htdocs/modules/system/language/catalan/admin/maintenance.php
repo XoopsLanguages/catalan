@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Comprova la taula o taules');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analitza la taula o taules');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'registre(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimitza la taula o taules');
+
+// ---- scaffolded for [catalan] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'No s\'ha pogut crear ni protegir el directori de bolcats, de manera que no s\'ha escrit cap bolcat.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'El bolcat s\'ha escrit, però no s\'han pogut restringir els permisos al propietari (0600). Reviseu el fitxer abans de deixar-lo al servidor.');

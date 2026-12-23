@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Longitud màxima: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Esteu segur que voleu tancar la sessió?');
+
+// ---- scaffolded for [catalan] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'La contrasenya conté un caràcter que no es pot utilitzar.');
+define('_US_PWDTOOLONG', 'La contrasenya supera la longitud màxima.');
+define('_US_FORGETDEVICES', 'Oblida els dispositius recordats');
+define('_US_FORGETDEVICES_CONFIRM', 'Voleu impedir que tots els dispositius que recorden aquest compte iniciïn la sessió automàticament? Cadascun us demanarà la contrasenya la propera vegada. Les sessions ja obertes en altres dispositius continuaran obertes fins que acabin; canvieu la contrasenya per acabar-les també.');
+define('_US_FORGETDEVICES_DONE', 'S\'han oblidat els vostres dispositius recordats. Cadascun us demanarà la contrasenya la propera vegada.');
+define('_US_FORGETDEVICES_FAILED', 'No s\'han pogut oblidar els vostres dispositius recordats. Torneu-ho a provar més tard.');
+define('_US_REMEMBER_NOT_CLEARED', 'No s\'ha pogut esborrar al servidor l\'inici de sessió recordat en aquest dispositiu. El seu propietari el pot aturar amb «Oblida els dispositius recordats» a la configuració del seu compte.');
+define('_US_LOGOUT_UNCONFIRMED', 'S\'ha tancat la sessió d\'aquest dispositiu, però el lloc no ha pogut confirmar que s\'hagi cancel·lat l\'inici de sessió recordat. Si creieu que la galeta s\'ha copiat, feu servir «Oblida els dispositius recordats» o canvieu la contrasenya.');
+define('_US_REMEMBER_NOT_SAVED', 'Heu iniciat la sessió, però no s\'ha pogut recordar aquest dispositiu. La propera vegada se us demanarà la contrasenya.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Administradors web');
+define('_US_GROUP_USERS', 'Usuaris registrats');
+define('_US_GROUP_ANONYMOUS', 'Usuaris anònims');
+define('_US_LANGUAGE', 'Idioma');
+define('_US_LANGUAGE_DESC', 'Seleccioneu l\'idioma del vostre compte.');

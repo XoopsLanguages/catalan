@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s usuari(s) trobat(s)');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No existeix aquest usuari');
+
+// ---- scaffolded for [catalan] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'L\'adreça electrònica no és vàlida');

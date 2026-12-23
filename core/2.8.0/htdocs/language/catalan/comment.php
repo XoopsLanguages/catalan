@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Deshabilitar comentaris');
 define('_CM_USER', 'Nom');
 define('_CM_EMAIL', 'Correu electrònic');
 define('_CM_URL', 'Lloc web');
+
+// ---- scaffolded for [catalan] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'No s\'ha pogut desar el comentari.');

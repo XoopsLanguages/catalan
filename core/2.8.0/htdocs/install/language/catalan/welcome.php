@@ -19,7 +19,7 @@ $content = '
 <h3>Requisits</h3>
 <ul>
     <li>WWW Servidor (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS, etc.)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 o superior, 8.4+ recomanat</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 o superior, 8.5+ recomanat</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 o superior, 8.4.5+ recomanat </li>
 </ul>
 <h3>Abans de tu install</h3>

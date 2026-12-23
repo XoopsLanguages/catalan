@@ -312,3 +312,33 @@ define('_MD_AM_TWOFACTORMODE', 'Autenticació de dos factors');
 define('_MD_AM_TWOFACTORMODEDSC', 'Desactivat pausa cada verificació del segon factor mantenint la inscripció de cada membre. Opcional permet als membres inscriure una aplicació d\'autenticació o codis per correu electrònic, i verifica els membres ja inscrits.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Desactivat (en pausa)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Opcional');
+
+// ---- scaffolded for [catalan] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Editors');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Botons de la barra d\'eines de SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Botons que es mostren a la barra d\'eines de SCEditor. Mantenen l\'ordre i l\'agrupació estàndard; desmarqueu un botó per amagar-lo. El botó mp3 només apareix mentre l\'extensió mp3 està activada al config.php de textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Connectors de SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Connectors opcionals de SCEditor que es carreguen: autosave (restaura el text no enviat), autoyoutube (converteix els enllaços de YouTube enganxats en vídeos), plaintext (enganxa com a text pla), undo (historial de desfer/refer).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Voleu activar les emoticones a SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Mostra el botó d\'emoticones i converteix els codis de smileys en imatges mentre s\'escriu. Els smileys provenen de Sistema > Smileys.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Voleu permetre canviar la mida de SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Permet als usuaris arrossegar la vora inferior per canviar la mida de l\'editor.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Voleu que SCEditor creixi amb el contingut?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Fa que l\'editor s\'alci automàticament a mesura que el text creix.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Voleu activar la correcció ortogràfica a SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Utilitza el corrector ortogràfic del navegador mentre s\'escriu.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Amplada de SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Amplada per defecte, per exemple 100% o 600px. Un mòdul que defineix la seva pròpia amplada la conserva.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Alçada de SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Alçada per defecte, per exemple 400px. Un mòdul que defineix la seva pròpia alçada la conserva.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Categoria d\'imatges deixades a SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID de la categoria d\'imatges que rep les imatges deixades o enganxades a l\'editor (vegeu Sistema > Imatges). 0 ho desactiva. Només els usuaris connectats que poden pujar fitxers a aquesta categoria poden deixar-hi imatges.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Predeterminat del lloc —');

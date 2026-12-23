@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "El bloc \"Contingut en espera\"
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Alçada del bloc (línies)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Idioma');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Visualització de l\'idioma');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Graella de banderes');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Banderes i noms natius');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Només noms natius');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Llista desplegable');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Columnes (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Amplada de la bandera en píxels (16–48)');

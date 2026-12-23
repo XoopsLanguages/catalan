@@ -37,3 +37,6 @@ define('_CONTINUE', 'Continuar');
 define('XOOPS_ERROR_ENCOUNTERED', 'Error');
 define('XOOPS_ERROR_SEE_BELOW', 'Vegeu a continuació els missatges.');
 define('_FILE_ACCESS_ERROR', 'No s\'ha pogut accedir al fitxer %s');
+
+// ---- scaffolded for [catalan] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Alterna la navegació');

@@ -11,7 +11,7 @@ define('_AM_TH_AGENT', 'AGENT');
 define('_AM_TH_TYPE', 'Tipus');
 define('_AM_TH_DESCRIPTION', 'Descripció');
 define('_AM_TH_BADIPS','IPs incorrectes<br><br><span style="font-weight:normal;">Escriu cada IP una línia<br>en blanc vol dir que totes les IP estan permeses</span>');
-define('_AM_TH_GROUP1IPS','IPs permeses per al grup=1<br><br><span style="font-weight:normal;">Escriu cada IP una línia.<br>192.168. significa 192.168.*<br>blank significa que totes les IP estan permeses</span>');
+define('_AM_TH_GROUP1IPS','IP permeses per a Group=1<br><br><span style="font-weight:normal;">Introduïu una adreça o prefix per línia. Els prefixos acaben amb un punt o dos punts (192.168. o 2001:db8:).<br>Incloeu la vostra IP actual o deixeu-ho en blanc per permetre totes les IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Registre compacte');
 define('_AM_BUTTON_COMPACTLOG', 'Compacta-ho!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'S\'eliminaran els registres duplicats (IP,Tipus).');
@@ -66,3 +66,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'El mes passat');
 define('_AM_ADMINSTATS_LAST_WEEK', 'La setmana passada');
 define('_AM_ADMINSTATS_LAST_DAY', 'El darrer dia');
 define('_AM_ADMINSTATS_LAST_HOUR', 'L\'última hora');
+
+// ---- scaffolded for [catalan] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'No s\'ha desat cap de les dues llistes. Introduïu adreces o prefixos vàlids del Grup 1 que incloguin la vostra IP actual, o deixeu el camp en blanc per permetre totes les IP.');

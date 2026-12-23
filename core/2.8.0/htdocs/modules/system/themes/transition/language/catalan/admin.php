@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Si necessiteu més ajuda i informació per utilit
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Paquets Composer');
+
+// ---- scaffolded for [catalan] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editors');
+define('_OXYGEN_DARK_MODE', 'Mode fosc');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Cap avís de seguretat publicat afecta una versió instal·lada (comprovat amb Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'La comprovació d\'avisos no està disponible.');

@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Ho sentim, els fitxers Flash (.swf) ja no s\'admet
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Desconnectat del tauler de publicitat');
+
+// ---- scaffolded for [catalan] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Voleu tancar la sessió de l\'àrea de clients de banners?');
+define('_BANNERS_LOGGED_OUT', 'Heu tancat la sessió de l\'àrea de clients de banners.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Voleu enviar les estadístiques del banner %d a l\'adreça electrònica del vostre compte?');

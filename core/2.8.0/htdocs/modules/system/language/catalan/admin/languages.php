@@ -1,8 +1,8 @@
 <?php
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Bandera (opcional)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Marcador automàtic (segons l\'idioma)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'S\'assigna una bandera automàticament. Trieu un PNG local d\'imatges o banderes per anul·lar-lo, o esborra el nom del fitxer per restaurar l\'elecció automàtica.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Bandera automàtica (segons l\'idioma)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'S\'assigna una bandera automàticament. Trieu-ne una altra d\'images/flags, o la bandera automàtica per tornar-hi.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Descarregar resultats');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Descarregat i instal·lat');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP enviat al navegador (no instal·lat)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d fitxers font actualitzats. Còpi
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Vista prèvia del codi');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtra per nom o codi d\'idioma');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Seleccionat (incloses les files ocultes):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Mostra als visitants nous l\'idioma del seu navegador, si està activat aquí');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Altrament, els visitants nous veuen l\'idioma per defecte. El bloc d\'idioma i l\'idioma del perfil d\'usuari sempre tenen preferència.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Purga la memòria cau de traducció');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Actualitzeu les traduccions després de les edicions manuals. També esborra tota la memòria cau de sortida Smarty renderitzada.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'S\'han esborrat la traducció i la memòria cau de sortida Smarty renderitzada.');
